@@ -1,6 +1,6 @@
 # Day 04 – Introduction to CSS and Webpage Styling
 
-**Date:** 28 June 2026  
+**Date:** 30 June 2026  
 **Training Organization:** Neuhance, Mohali  
 **Project:** Digital Lost and Found Portal
 

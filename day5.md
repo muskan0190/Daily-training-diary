@@ -1,6 +1,6 @@
 # Day 05 – CSS Box Model, Flexbox and Responsive Design
 
-**Date:** 29 June 2026  
+**Date:** 1 July 2026  
 **Training Organization:** Neuhance, Mohali  
 **Project:** Digital Lost and Found Portal
 

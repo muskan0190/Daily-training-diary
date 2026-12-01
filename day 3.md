@@ -1,6 +1,6 @@
 # Day 03 – HTML Forms, Tables and Input Elements
 
-**Date:** 27 June 2026  
+**Date:** 29 June 2026  
 **Training Organization:** Neuhance, Mohali  
 **Project:** Digital Lost and Found Portal
 

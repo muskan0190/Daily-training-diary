@@ -1,6 +1,6 @@
 # Day 06 – Revision of HTML and CSS & Homepage Planning
 
-**Date:** 30 June 2026  
+**Date:** 2 July 2026  
 **Training Organization:** Neuhance, Mohali  
 **Project:** Digital Lost and Found Portal
 
